@@ -1,0 +1,137 @@
+body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.form-container {
+    background-color: #ededed;
+    padding: 30px;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Har bir qatorning joylashuvi (Flexbox) */
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Chap tomondagi Yozuvlar (Label) */
+.form-group > label {
+    width: 30%;
+    text-align: right;
+    padding-right: 20px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Input konteyneri (Rasm + Input birlashmasi) */
+.input-container {
+    width: 70%;
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+/* Iconlar joylashgan blok */
+.input-container .icon {
+    background-color: #f0f0f0;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid #ccc;
+}
+
+.input-container .icon img {
+    width: 16px;
+    height: 16px;
+    opacity: 0.6; /* Ikkinchi rasmdagidek ochroq rang beradi */
+}
+
+/* Input, Select va Textarea elementlari */
+.input-container input, 
+.input-container select, 
+.input-container textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #333;
+    background-color: transparent;
+}
+
+.input-container textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+.textarea-container {
+    align-items: flex-start;
+}
+
+.textarea-container .icon {
+    height: 38px; /* Icon faqat tepada turishi uchun */
+}
+
+/* Radio tugmalar dizayni */
+.radio-group {
+    align-items: flex-start;
+}
+
+.radio-options {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 2px;
+}
+
+.radio-options label {
+    font-size: 14px;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* Tugma (Send Button) */
+.button-group {
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.send-btn {
+    background-color: #d99a3c;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+    transition: background 0.2s;
+}
+
+.send-btn:hover {
+    background-color: #c4852d;
+}
+
+.send-btn .arrow {
+    font-size: 14px;
+}
